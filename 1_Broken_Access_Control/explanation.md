@@ -1,5 +1,5 @@
 
-# Broken Access Control — IDOR
+# Broken Access Control — IDOR==(Insecure Direct Object Reference)
 
 ## Objective
 
